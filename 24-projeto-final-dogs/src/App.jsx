@@ -1,7 +1,13 @@
 import React from 'react'
+import './App.css'
+import Api from './api/Api'
 
 function App() {
-  return <>App react</>
+  return (
+    <>
+      <Api />
+    </>
+  )
 }
 
 export default App
